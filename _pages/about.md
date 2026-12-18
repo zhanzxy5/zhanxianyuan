@@ -27,6 +27,7 @@ Our team is looking for student interns/postdocs at [AIR](https://air.tsinghua.e
 
 Recent News and Activities
 ---
+* <b>Dec. 2026:</b> Our two recent papers "[The Missing Temporal Dimension in Flow-Based Action Chunking](http://zhanxianyuan.xyz/publication/2027-1st_Order_ACT)" and "[Making Every Interaction Count: Efficient Real-World RL for Robot Policies](http://zhanxianyuan.xyz/publication/2027-DEC)" have been accepted in ICLR 2027!
 * <b>Sep. 2026:</b> Our three recent papers "[ODEWorld: A Continuous Predictive Architecture via Physical-Time Flow](http://zhanxianyuan.xyz/publication/2026-ODEWorld)", "[Higher-Order Action Supervision Makes A Strong Policy Class](http://zhanxianyuan.xyz/publication/2026-1st_Order_Sup)", and "[Horizon Adaptive Offline Policy Learning via Value Stitching](http://zhanxianyuan.xyz/publication/2026-VAST)" have been accepted in NeurIPS 2026!
 * <b>Sep. 2026:</b> Our paper "[X-Tokenizer: A Multimodal Action Tokenizer for Vision-Language-Action Model Pretraining](http://zhanxianyuan.xyz/publication/2026-Xtokenizer)" has been accepted in CoRL 2026.
 * <b>Aug. 2026:</b> We have released "[ODEWorld: A Continuous Predictive Architecture via Physical-Time Flow](http://zhanxianyuan.xyz/publication/2026-ODEWorld)", the first continuous-time latent world model that is built upon a novel physical-time flow mechanism.
